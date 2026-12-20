@@ -605,3 +605,7 @@ collections:
     template: {name: Collection, collection: 328247}
   A Quiet Place Collection:
     template: {name: Collection, collection: 521226}
+  A Dog's Purpose Collection:
+    template: {name: Collection, collection: 591028}
+  Sin City Collection:
+    template: {name: Collection, collection: 135179}
