@@ -18,8 +18,9 @@ collections:
           - Superman Collection
           - Wonder Woman Collection
           - Justice League Collection
+          - Superman (DCU) Collection
     summary: Collection of all DC Comics, movie adaptations.
-    tmdb_movie: 495764, 436270, 565770, 314, 298618, 44912, 9651
+    tmdb_movie: 495764, 436270, 565770, 314, 298618, 44912, 9651, 1081003, 1452, 1400940
     url_poster: https://theposterdb.com/api/assets/113156
   DC Extended Universe:
     plex_search:
@@ -40,6 +41,20 @@ collections:
       and characters.
     tmdb_movie: 495764, 436270, 565770, 298618
     url_poster: https://theposterdb.com/api/assets/13713
+  DC Universe Collection:
+    plex_search:
+      any:
+        collection:
+          - Superman (DCU) Collection
+    summary: >-
+      The DC Universe (DCU) is an American media franchise and shared universe based on characters 
+      from DC Comics publications. It was created by James Gunn and Peter Safran, the first co-chairmen 
+      and co-CEOs of DC Studios. The DCU is a soft reboot of a previous franchise, the DC Extended 
+      Universe (DCEU), retaining select cast members and narrative elements but disregarding others. 
+      In contrast to the previous state of DC Comics adaptations, the DCU features a unified continuity 
+      and story across live-action films and television, animation, and video games. 
+    tmdb_movie: 1081003, 1400940
+    url_poster: https://theposterdb.com/api/assets/647024
   Disney Live-Action Collection:
     plex_search:
       any:
