@@ -609,3 +609,5 @@ collections:
     template: {name: Collection, collection: 591028}
   Sin City Collection:
     template: {name: Collection, collection: 135179}
+  Superman (DCU) Collection:
+    template: {name: Collection, collection: 1540907}
